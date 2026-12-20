@@ -1,0 +1,23 @@
+{
+  "name": "cornerapi",
+  "version": "0.1.0",
+  "description": "Check live CornerAPI model prices vs official rates, verify your API key, and configure OpenAI-compatible clients in one step.",
+  "author": {
+    "name": "CornerAPI",
+    "url": "https://cornerapi.com"
+  },
+  "homepage": "https://cornerapi.com",
+  "repository": "https://github.com/xuduo178-cmd/cornerapi-skills",
+  "license": "MIT",
+  "keywords": [
+    "cornerapi",
+    "openai-compatible",
+    "llm-api",
+    "deepseek",
+    "glm",
+    "kimi",
+    "qwen",
+    "pricing"
+  ],
+  "skills": "./"
+}
